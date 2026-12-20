@@ -4,6 +4,8 @@
 [![Close Knit MCP server on Glama](https://glama.ai/mcp/servers/bmsdave/close-knit-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bmsdave/close-knit-mcp)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/bmsdave/close-knit-mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bmsdave-close-knit-mcp-39db731f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bmsdave-close-knit-mcp-39db731f)
+
 Close Knit gives AI assistants evidence about neighbourhoods and homes in England, with London in depth, to help people choose where to live. It is a remote MCP server: recorded sale prices, rents, crime, schools, flood risk, commute times, noise and more, from official open data. Every tool answer is an evidence envelope with a `value`, a `confidence`, the `evidence[]` behind it, its `sources[]` (with licence) and `caveats[]`. Every neighbourhood and local authority in England is covered; London adds address-level sale history, door-to-door TfL commute times and London-only layers. Ranks and percentiles compare an area with its own region (`rankScope` names it). It is free, with no account or sign-in. Website: https://getcloseknit.com · Setup for every assistant: https://getcloseknit.com/agents.
 
 ```
