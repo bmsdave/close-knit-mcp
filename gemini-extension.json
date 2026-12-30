@@ -1,7 +1,7 @@
 {
   "name": "close-knit-mcp",
-  "version": "1.0.1",
-  "description": "Evidence about neighbourhoods and homes in England, London in depth: prices, rents, crime, schools, flood risk and commutes from official open data.",
+  "version": "1.0.2",
+  "description": "Find where to live in England: areas ranked for your budget, commute and schools. Check a price or a rent rise.",
   "mcpServers": {
     "close-knit": {
       "httpUrl": "https://getcloseknit.com/mcp"
